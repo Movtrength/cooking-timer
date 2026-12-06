@@ -1,5 +1,5 @@
-/* 요리 레시피 v4.5 — 오프라인 캐시 */
-const CACHE = 'cooking-timer-v4.5';
+/* 요리 레시피 v4.6 — 오프라인 캐시 */
+const CACHE = 'cooking-timer-v4.6';
 const SHELL = [
   './',
   './index.html',
